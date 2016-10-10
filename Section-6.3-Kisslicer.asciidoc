@@ -6,4 +6,4 @@ Kisslicer produces very nice looking gcode, although it performs poorly with thi
 
 Install the program and overwrite the .ini files with our settings. 
 
-https://github.com/laydrop/i3_Berlin/wiki/Section-6.4-Dual-Printing[Next] 
+link:Section-6.4-Dual-Printing[Next] 

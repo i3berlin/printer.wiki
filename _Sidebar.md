@@ -1,40 +1,40 @@
 ##i3 Berlin   
- [**1 Introduction**](wiki/Section-1-Introduction)  
- [1.1](wiki/Section-1.1-History): History  
- [1.2](wiki/Section-1.2-Tools-and-Parts): Tools and Parts  
- [1.3](wiki/Section-1.3-Preparing-Casings): Preparing the Casings  
+ [**1 Introduction**](Section-1-Introduction)  
+ [1.1](Section-1.1-History): History  
+ [1.2](Section-1.2-Tools-and-Parts): Tools and Parts  
+ [1.3](Section-1.3-Preparing-Casings): Preparing the Casings  
   
-[**2 Assembly of the Y-Unit**](wiki/Section-2-Assembly-of-the-Y-Unit)  
- [2.1](wiki/Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply): Rods and Power Supply  
- [2.2](wiki/Section-2.2-Assembly-of-the-Y-Unit-Mounting-the-Front-and-Back-Plate): Front- and Back- Plate  
- [2.3](wiki/Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt): Mounting Y-Carriage and Belt  
+[**2 Assembly of the Y-Unit**](Section-2-Assembly-of-the-Y-Unit)  
+ [2.1](Section-2.1-Assembly-of-the-Y-Unit-Mounting-the-threaded-Rods-and-Power-Supply): Rods and Power Supply  
+ [2.2](Section-2.2-Assembly-of-the-Y-Unit-Mounting-the-Front-and-Back-Plate): Front- and Back- Plate  
+ [2.3](Section-2.3-Assembly-of-the-Y-Unit-Mounting-the-Y-Carriage-and-Timing-Belt): Mounting Y-Carriage and Belt  
   
-[**3 Assembly of the XZ-Unit**](wiki/Section-3-Assembly-of-the-XZ-Unit)  
- [3.1](wiki/Section-3.1-Assembly-of-the-XZ-Unit-Mounting-the-X-Axis): Mounting the X-Axis  
- [3.2](wiki/Section-3.2-Assembly-of-the-XZ-Unit-Mounting-the-Z-Axis): Mounting the Z-Axis  
- [3.3](wiki/Section-3.3-Assembly-of-the-XZ-Unit-Mounting-the-Timing-Belt): Mounting the Timing Belt  
- [3.4](wiki/Section-3.4-Assembling-the-Extruder): Assembling the Extruder  
+[**3 Assembly of the XZ-Unit**](Section-3-Assembly-of-the-XZ-Unit)  
+ [3.1](Section-3.1-Assembly-of-the-XZ-Unit-Mounting-the-X-Axis): Mounting the X-Axis  
+ [3.2](Section-3.2-Assembly-of-the-XZ-Unit-Mounting-the-Z-Axis): Mounting the Z-Axis  
+ [3.3](Section-3.3-Assembly-of-the-XZ-Unit-Mounting-the-Timing-Belt): Mounting the Timing Belt  
+ [3.4](Section-3.4-Assembling-the-Extruder): Assembling the Extruder  
   
-[**4 Wiring**](wiki/Section-4-Wiring)  
- [4.1](wiki/Section-4.1-Wiring-the-Power-Supply): Wiring the Power Supply  
- [4.2](wiki/Section-4.2-Wiring-the-Z-Unit): Wiring the Z-Unit  
- [4.3](wiki/Section-4.3-Wiring-the-Y-Unit): Wiring the Y-Unit  
- [4.4](wiki/Section-4.4-Wiring-the-X-Axis): Wiring the X-Axis  
- [4.5](wiki/Section-4.5-Gluing-the-Endstop-Magnets): Gluing the Endstop Magnets  
- [4.6](wiki/Section-4.6-Uploading-Firmware): Uploading Firmware  
- [4.7](wiki/Section-4.7-Wiring-the-Extruder): Wiring the Extruder  
- [4.8](wiki/Section-4.8-Mounting-the-Heatbed): Mounting the Heatbed  
+[**4 Wiring**](Section-4-Wiring)  
+ [4.1](Section-4.1-Wiring-the-Power-Supply): Wiring the Power Supply  
+ [4.2](Section-4.2-Wiring-the-Z-Unit): Wiring the Z-Unit  
+ [4.3](Section-4.3-Wiring-the-Y-Unit): Wiring the Y-Unit  
+ [4.4](Section-4.4-Wiring-the-X-Axis): Wiring the X-Axis  
+ [4.5](Section-4.5-Gluing-the-Endstop-Magnets): Gluing the Endstop Magnets  
+ [4.6](Section-4.6-Uploading-Firmware): Uploading Firmware  
+ [4.7](Section-4.7-Wiring-the-Extruder): Wiring the Extruder  
+ [4.8](Section-4.8-Mounting-the-Heatbed): Mounting the Heatbed  
   
-[Cable Lengths Rumba](wiki/Section-4-Cable-Lengths-RUMBA)  
+[Cable Lengths Rumba](Section-4-Cable-Lengths-RUMBA)  
   
-[**5 Calibration**](wiki/Section-5-Calibration)  
- [5.1](wiki/Section-5.1-Testing-Functionality): Testing Functionality  
- [5.2](wiki/Section-5.2-Calibrating-the-Y-Axis): Calibrating the Y Axis  
- [5.3](wiki/Section-5.3-Calibrate-the-X-Axis): Calibrating the X Axis  
- [5.4](wiki/Section-5.4-Calibrating-the-Print-Platform): Calibrating the Print Platform  
+[**5 Calibration**](Section-5-Calibration)  
+ [5.1](Section-5.1-Testing-Functionality): Testing Functionality  
+ [5.2](Section-5.2-Calibrating-the-Y-Axis): Calibrating the Y Axis  
+ [5.3](Section-5.3-Calibrate-the-X-Axis): Calibrating the X Axis  
+ [5.4](Section-5.4-Calibrating-the-Print-Platform): Calibrating the Print Platform  
   
-[**6 Printing**](wiki/Section-6-Printing)  
- [6.1](wiki/Section-6.1-FilamentHolder): Filament Holder  
- [6.2](wiki/Section-6.2-Cura): Cura  
- [6.3](wiki/Section-6.3-Kisslicer): Kisslicer  
- [6.4](wiki/Section-6.4-Dual-Printing): Dual Printing  
+[**6 Printing**](Section-6-Printing)  
+ [6.1](Section-6.1-FilamentHolder): Filament Holder  
+ [6.2](Section-6.2-Cura): Cura  
+ [6.3](Section-6.3-Kisslicer): Kisslicer  
+ [6.4](Section-6.4-Dual-Printing): Dual Printing  

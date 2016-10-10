@@ -1,21 +1,18 @@
 link:Section-4.7-Wiring-the-Extruder[Next]
 
 * Connect the display. 
-** NOTICE: If the screens stays blue after you uploaded the Firmware. You did connect the two plugs on the back of the Display in the wrong order, please swap them.
+** NOTICE: If the screen stays blue after you uploaded the Firmware. You did connect the two plugs on the back of the Display in the wrong order, please swap them.
 
 |====
 |image:media/Section_4_0048.png[width=600]
 |====
 
 
-* Download and install Cura from link:http://i3berlin.com/downloads[i3berlin.com].
+* Download and install Cura from link:https://github.com/i3berlin/Cura/releases[github.com/i3berlin/Cura].
 
-* Windows user have to take care to install all drivers, the installer contains 3 install packages that follow one an other.
+* Windows user have to take care to install all drivers, the installer contains 3 install packages that follow one another.
 
-* For OSX newer than 10.8 please install th serial driver from link:https://www.i3berlin.com/wp-content/uploads/2015/11/FTDIUSBSerialDriver_v2_3.dmg[here].
-
-
-* Now download the Firmware hex file from link:http://i3berlin.com/downloads[i3berlin.com], select the single or dual version depending on your printer.
+* Now download the Firmware hex file from link:https://github.com/i3berlin/firmware/releases[github.com/i3berlin/firmware], select the single or dual version depending on your printer.
 
 * Connect the USB cable.
 * Connect the power and turn the printer on.
@@ -47,9 +44,9 @@ link:Section-4.7-Wiring-the-Extruder[Next]
 |image:staticmedia/cura_4_screenshot.png[width=600]
 |====
 
-* If you get stuck here, there are sevral reasons depending on your OS.
-** Windows: check the Device Manager if the printer shows up under COM Ports if it is pluged in and turned on, if not make shure to install Cura and wait to install the rumba drivers.
-** OSX: make shure that you instaled the FTDIUSBSerialDriver driver dmg and reboot before you continue.
+* If you get stuck here, there are several reasons depending on your OS.
+** Windows: check the Device Manager if the printer shows up under COM Ports if it is plugged in and turned on, if not make sure to install Cura and wait to install the rumba drivers.
+** OSX: make sure that you installed the FTDIUSBSerialDriver driver dmg and reboot before you continue.
 
 ** Linux: make shure you are in user group dialout, on ubuntu edit /etc/apparmor.d/usr.sbin.cupsd and add a line like '/dev/ttyACM* rw,'.
 

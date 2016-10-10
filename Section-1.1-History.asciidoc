@@ -5,7 +5,7 @@ link:Section-1-Introduction[Section Menu]
 It all started with http://adrianbowyer.net/[Adrian Bowyer], professor at the university of Bath in the UK. He felt inspired by a much older idea of the universal constructor, a theoretical machine by the mathematician http://en.wikipedia.org/wiki/Von_Neumann_universal_constructor[John von Nuemann] just after WW2. This machine could reproduce itself and look for it´s own raw materials and take care of it´s own transport. Bowyer´s machine didn´t have to be that complicated, if it could only make half of it´s own parts it would already be a breakthrough. 
 
 |====
-|image:http://adrianbowyer.net/web_images/portrait.jpg[width=200] + 
+|image:http://adrianbowyer.com/images/ab-small.jpg[width=200] + 
 Adrian Bowyer
 |====
 

@@ -19,7 +19,7 @@ link:Section-1.3-Preparing-Casings[Next]
 '*' Included in the Workshop, NOT included in the Kit.
 
 This is the list of all the parts you will find in the box if you bought a kit or workshop.
-A full Bill of Materials can be found blob/master/BOM.csv[here]
+A full Bill of Materials can be found https://github.com/i3berlin/printer/blob/master/BOM.csv[here]
 
 Tip: you can enlarge the images by right click and then view the image. 
 

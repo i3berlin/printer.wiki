@@ -110,7 +110,7 @@ image:media/Section_1_0160.png[width=100] +
 * Push the screw and nut into the slots of the plastic parts
 ** Make sure the hexagon of the screw is reachable through the hole in the Height adjuster
 ** Later this assembly will enable you to adjust the height of the smooth rod
-
+Tip : Put the screw and the nut onto the slot of the plastic part and heat up the screw with a soldering iron and push it slowly into the slot ( let it cool down for at least 5 Minutes before moving the screw again)
 
 <<<
 

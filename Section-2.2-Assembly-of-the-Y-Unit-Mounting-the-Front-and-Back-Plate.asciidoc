@@ -100,7 +100,7 @@ image:media/Section_1_0103.png[width=100] +
 * Pull the power cable through the hole on the left of the Power Connector Cover.
 * Mount the Power Connector Cover with the plastic screw.
 * The teeth washer should ensure electrical contact between the ground wire and the aluminium back plate. 
-* Updated Version: use a ziptie in order to tighten the Cable (if you don't have holes in the Power Connector Cover ask the manufakter. Only relevant for German/EU Production.)
+* CE Note: use a ziptie in order to tighten the Cable (if you don't have holes in the Power Connector Cover ask the manufakter. Only relevant for German/EU Production.)
 
 ''''
 <<<

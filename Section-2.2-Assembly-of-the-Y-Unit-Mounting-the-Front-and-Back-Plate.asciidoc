@@ -40,7 +40,8 @@ image:media/Section_1_0034.png[width=100] +
 2x Torx 3x10 Screw
 |====
 
-* Mount the motor onto the Y-Motor Holder
+* Mount the motor onto the Y-Motor Holder 
+* If its available, put a Anti-Interference-Rubber between Motor and the Y-Motor mount
 * Be sure that the motor connector is facing downwards.
 * Mount the end-stop with its cover. Don't make the screws too tight.
 ** Find the covers in the bag with Acrylic laser cut parts

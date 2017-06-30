@@ -80,7 +80,7 @@ image:media/Section_1_0011.png[width=100] +
 |====
 
 * Be gentle with the aluminium plates. You don't want to scratch them already. 
-* Click the power connector into the Back Plate.
+* Click the power connector into the Back Plate. (Make sure that the Back Plate is on the right side)
 
 ''''
 <<<

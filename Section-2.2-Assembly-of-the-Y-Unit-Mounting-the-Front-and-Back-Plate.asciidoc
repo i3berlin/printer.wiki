@@ -164,6 +164,7 @@ image:media/Section_1_0033.png[width=100] +
 * Put the Back Plate on the M10 Rods. 
 * Tighten the round nuts and the corresponding M10 nuts in such a way that the back plate is nice and straight.
 * Critical moment: Rods and Plates should all have an angle of 90 and the smooth Rods shouldn't move at all because the printing Quality relies on that 
+
 The result looks like this:
 
 |====

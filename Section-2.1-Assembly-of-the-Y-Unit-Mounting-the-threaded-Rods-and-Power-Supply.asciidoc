@@ -22,8 +22,8 @@ image:media/Section_1_0023.png[width=100] +
 
 * Slide the right Power-Supply mount onto the M10 rod. 
 * Put a washer on both sides.
-* One spring washers on each sides
-* and one nuts on each sides. 
+* One spring washers on each side
+* and one nuts on each side. 
 * Do not make the nuts tight yet. Leave about 5cm place between the nuts.
 
 <<<

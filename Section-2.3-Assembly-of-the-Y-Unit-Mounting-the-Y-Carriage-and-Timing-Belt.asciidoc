@@ -24,12 +24,13 @@ image:media/Section_1_0035.png[width=100] +
 |====
 1.1+|image:media/Section_2_0022.png[width=450]|
 image:media/Section_1_0041.png[width=100] +
-3x Ziptie
+3x Ziptie 4mm
 |====
 
 * Mount the Y-Carriage onto the linear bearings with zipties. 
 * Mind the orientation of all parts
-* Cut off the loose ends of the zipties. 
+* Cut off the loose ends of the zipties.
+* Additionally stick the linear bearing on the Y-Carriage from below. Do not stick the smooth rods!
 * Check if the Y-Carriage can move smoothly. It should move by gravity if you tilt the Y-Unit.
 
 

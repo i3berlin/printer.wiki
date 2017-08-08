@@ -44,7 +44,7 @@ image:media/Section_1_0020.png[width=100] +
 2x M3x12 Counter Sunk
 |====
 
-* Mount both motors onto the fan holder and base plate
+* Mount both motors onto the fan holder and base plate. Rubber between Motor and Fan Holder.
 * Make sure the motors are straight and tighten the screws well
 
 ''''

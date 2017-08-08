@@ -160,6 +160,7 @@ image:media/Section_1_0126.png[width=100] +
 |====
 
 * Remove all the protective films, but leave the film on the matte side of the Top Bottom part. 
+* Drill a 4.5 mm hole for a reset buttom next to the existing hole. Ask for the correct position.
 * Glue the two parts together, take care of alignment.
 
 ''''

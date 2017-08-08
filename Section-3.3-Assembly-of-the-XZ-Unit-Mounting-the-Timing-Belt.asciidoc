@@ -90,8 +90,10 @@ image:media/Section_1_0027.png[width=100] +
 1.1+|image:media/Section_3_0019.png[width=450]|
 image:media/Section_1_0165.png[width=100] +
 1x Rubber Strip
+4x small zipties
 |====
 
+*On the XZ Plate there are 4 holes already drilled. Fiddle a ziptie through each, so they make a loop on the rear side. This is to hold the cables in place later.
 * Put the rubber strip to the bottom of the XZ-Frame with some drips of super glue.
 
 

@@ -150,6 +150,8 @@ image:media/Section_1_0095.png[width=100] +
 2x E3D Nozzle
 |====
 
+***By Using the Vulcano Hotend please follow this Link: https://wiki.e3d-online.com/wiki/E3D-v6_Assembly#HotSide ***
+
 * Screw the Heatbreak and the nozzle into the Heater Block
 ** Handtight is well enough
 ** there might be a teflon inliner , do not put it in yet
